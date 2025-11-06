@@ -1,0 +1,376 @@
+   a {
+      text-decoration: none;
+   }
+
+   li {
+      list-style: none;
+   }
+
+   * {
+      font-family: "Jost", sans-serif;
+      font-family: "Vollkorn", serif;
+   }
+
+   p {
+      font-family: "Jost", sans-serif;
+   }
+
+   span {
+      display: block;
+      font-family: "Vollkorn", serif;
+   }
+   hr{
+      color: rgba(255, 255, 255, 0.747);
+      width: 70%;
+      margin: auto;
+   
+   }
+
+   .btnn {
+      padding: 21px 44px;
+      background-color: #00413D;
+      font-weight: 500;
+      color: white;
+      font-size: 18px;
+     
+   }
+   .btnn:hover{
+      background-color: #E5745D;
+      color: white;
+       outline: 7px solid #E5745D;
+      outline-offset: 1px solid;
+      border: 1px white solid;
+   }
+
+   /* nav start */
+   .navbar-nav {
+      gap: 49px;
+      padding: 37px 0px;
+      align-items: center;
+   }
+
+   .nav-item span {
+      font-weight: 400;
+      font-size: 18px;
+      color: #E5745D;
+      font-style: normal;
+   }
+
+   .nav-item a {
+      color: #00413D;
+      font-weight: 400;
+      font-size: 18px;
+      font-style: normal;
+   }
+
+   /* nav end */
+   /* banner */
+
+   .banner {
+      background-image: url("images/backgroud.png");
+      background-position: center;
+      background-repeat: no-repeat;
+      background-size: cover;
+      width: 100%;
+      height: 850px;
+      width: 1920px;
+      margin: auto;
+      position: relative;
+   }
+
+   .banner-content {
+      padding: 194px 721px 248px 365px;
+   }
+
+   .banner-content h1 {
+      font-weight: bold;
+      font-size: 100px;
+      color: white;
+      font-family: "Vollkorn", serif;
+   }
+
+   .banner-content p {
+      font-size: 20px;
+      font-weight: 400px;
+   }
+
+   .banner p {
+      color: rgba(255, 255, 255, 0.589);
+      margin-bottom: 50px;
+   }
+
+   /* banner */
+
+   /* service */
+   #service-part {
+      margin: 230px 0px 120px 0px;
+   }
+
+   .service-sec {
+      text-align: center;
+   }
+
+   .service-sec p {
+      font-weight: 600;
+      font-size: 18px;
+      color: #E5745D;
+   }
+
+   .service-sec h2 {
+      font-family: "Vollkorn", serif;
+      font-size: 50px;
+      color: #00413D;
+      font-weight: 600;
+   }
+
+   .service-sec span {
+      display: block;
+   }
+
+   .card-sec {
+      padding: 50px 95px 50px 30px;
+      box-shadow: 0px 0px 10px;
+   }
+
+   .card-sec h2 {
+      font-weight: 800;
+      color: #00413D;
+      font-size: 24px;
+      font-family: "Vollkorn", serif;
+      padding: 26px 0px 15px 0px;
+   }
+
+   .card-sec p {
+      color: #00413D;
+      font-size: 16px;
+      font-weight: 400;
+      margin: 30px 0px;
+   }
+
+   svg.svg-inline--fa.fa-arrow-right-long {
+      color: #00413D;
+      font-size: 30px;
+   }
+
+   svg.svg-inline--fa.fa-arrow-right-long:hover {
+      color: #E5745D;
+   }
+
+   svg.svg-inline--fa.fa-arrow-right {
+      color: #00413D;
+      font-size: 30px;
+   }
+
+   svg.svg-inline--fa.fa-arrow-left {
+      color: #00413D;
+      font-size: 30px;
+   }
+
+   svg.svg-inline--fa.fa-arrow-right:hover {
+      color: #E5745D;
+   }
+
+   svg.svg-inline--fa.fa-arrow-left:hover {
+      color: #E5745D;
+   }
+
+   /* service end */
+   /*  animated part */
+   .animation-sec h2 {
+      font-weight: 600;
+      font-size: 50px;
+      color: #00413D;
+      font-family: "Vollkorn", serif;
+   }
+
+   .animation-sec p {
+      width: 570px;
+      margin-bottom: 50px;
+      color: #00413D;
+   }
+
+   .animation-content {
+      margin-bottom: 50px;
+   }
+
+   .animation-sec h6 {
+      text-transform: capitalize;
+      color: #E5745D;
+      font-weight: 600;
+      font-size: 18px;
+      font-family: "Vollkorn", serif;
+   }
+
+   .animation {
+      box-shadow: 0px 0px 4px;
+   }
+
+   .loader {
+      border: 1em solid lightgrey;
+      height: 167px;
+      width: 167px;
+      border-radius: 50%;
+      border-top: 1em solid purple;
+      animation: spin 1.5s linear infinite;
+   }
+
+   @keyframes spin {
+      100% {
+         transform: rotate(360deg);
+      }
+   }
+
+   /*  animated part */
+   /* my project */
+   #my-project-part {
+      margin: 120px 0px;
+   }
+
+   #my-project-part .service-sec {
+      text-align: start;
+   }
+
+   .project-content {
+      margin-bottom: 86px;
+   }
+
+   .project-sec {
+      padding-bottom: 30px;
+      box-shadow: 0px 0px 10px;
+   }
+
+   .project-sec img {
+      width: 100%;
+   }
+
+   .project-sec div {
+      padding: 0px 30px;
+   }
+
+   .project-sec span {
+      margin: 20px 0px 10px 0px;
+      color: #E5745D;
+      font-size: 16px;
+      font-weight: 600;
+   }
+
+   .project-sec h2 {
+      font-size: 24px;
+      font-weight: 600px;
+      font-family: "Vollkorn", serif;
+      color: #00413D;
+   }
+
+   .project-sec p {
+      font-size: 16px;
+      font-weight: normal;
+      color: #00413D;
+   }
+
+   .project-sec h3 {
+      font-family: "Jost", sans-serif;
+      font-weight: 600;
+      font-size: 18px;
+      color: #00413D;
+   }
+
+   .project-sec h3:hover {
+      color: #E5745D;
+   }
+
+   .batton {
+      text-align: center;
+   }
+
+   /* example */
+   #example-part {
+      margin: 120px 0px 108px 0px;
+   }
+
+   .service-sec .navbar-nav {
+      padding: 0px;
+      gap: 10px;
+   }
+
+   .one {
+      margin: 30px 0px;
+   }
+
+   /* example */
+   /* feedback */
+   #feedback-part {
+      background-image: url("images/bg.png");
+      background-position: center;
+      background-repeat: no-repeat;
+      background-size: cover;
+      width: 100%;
+      height: 688px;
+      width: 1920px;
+      margin: auto;
+      position: relative;
+   }
+
+   .feedback-content {
+      padding: 121px 165px 60px 204px;
+   }
+.carousel-item p{
+   padding: 30px 54px 30px 40px;
+   background-color: white;
+margin: 40px 0px 38px 0px;
+border-top: #E5745D 10px solid;
+
+}
+   /* feedback */
+   /* contact */
+   #contact-part{
+      margin: 132px 0px 120px 0px;
+   }
+   .emaig{
+      width: 100%;
+   }
+   .inputs .service-sec{
+      text-align: start;
+   }
+
+   .inputs li input{
+      color: #00413D;
+      padding: 10px 30px;
+      box-shadow: 0px 1px 0px #00413d77 ;
+      border: none;
+      font-size: large;
+      margin-bottom: 50px;
+   }
+   /* contact */
+   /* blog */
+   #blog-article-part {
+      margin: 120px 0px;
+   }
+
+   #blog-article-part .service-sec h2 {
+      margin-bottom: 40px;
+   }
+   /* footer */
+   footer{
+    background-image: url("images/bg.png");
+    width: 1920px;
+    height: 434px;
+    margin: auto;
+   }
+   .footer-part{
+  text-align: center;
+  padding: 40px 0px 60px 0px;
+   }
+   .footer-part button{
+      margin: 60px 30px 50px 0px;
+      background-color: #00413D;
+      color: white;
+      font-size: 18px;
+      font-weight: 600;
+      border: none;
+      border-right: 1px solid rgba(255, 255, 255, 0.356);
+   }
+   footer p{
+  text-align: center;
+  color: rgba(255, 255, 255, 0.726);
+  margin: 30px;
+   }
